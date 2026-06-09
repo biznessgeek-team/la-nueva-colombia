@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0a0b10" />
+  <meta name="description" content="La Nueva Colombia — Un movimiento ciudadano de despertar espiritual, unidad y acción civil pacífica para transformar la realidad de nuestra nación desde adentro." />
+  <meta property="og:title" content="La Nueva Colombia — El Despertar" />
+  <meta property="og:description" content="Tu despertar es inevitable. Únete al movimiento ciudadano de transformación interior y acción positiva." />
+  <meta property="og:image" content="assets/hero-banner.jpg" />
+  <title>La Nueva Colombia — El Despertar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet" />
+  <link rel="preload" as="image" href="assets/hero-banner.jpg" fetchpriority="high" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+<a class="skip-link" href="#contenido">Ir al contenido</a>
+
+<!-- ═══════════════════════════════════════════════════════
+     HEADER
+══════════════════════════════════════════════════════════ -->
+<header class="site-header" id="site-header">
+  <div class="container header-inner">
+    <a class="header-logo" href="#" aria-label="La Nueva Colombia — inicio">
+      <img src="assets/logo.png" alt="La Nueva Colombia" width="140" height="56" />
+    </a>
+    <nav class="site-nav" aria-label="Navegación principal">
+      <a href="#manifiesto">El Manifiesto</a>
+      <a href="#pilares">Pilares</a>
+      <a href="#meditacion">Meditación</a>
+      <a href="#contenido">Contenido</a>
+      <a href="#unete" class="nav-cta">Únete</a>
+    </nav>
+    <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Abrir menú">
+      <span class="nav-toggle-bar"></span>
+      <span class="nav-toggle-bar"></span>
+      <span class="nav-toggle-bar"></span>
+    </button>
+  </div>
+</header>
+
+<!-- Mobile nav -->
+<nav class="mobile-nav" id="mobile-nav" aria-label="Menú móvil" aria-hidden="true">
+  <a href="#manifiesto" class="mobile-nav-link">El Manifiesto</a>
+  <a href="#pilares" class="mobile-nav-link">Pilares</a>
+  <a href="#meditacion" class="mobile-nav-link">Meditación</a>
+  <a href="#propuestas" class="mobile-nav-link">Propuestas</a>
+  <a href="#contenido" class="mobile-nav-link">Contenido</a>
+  <a href="#unete" class="nav-cta">Únete al Movimiento</a>
+</nav>
+
+<main id="contenido">
+
+  <!-- ═══════════════════════════════════════════════════
+       HERO
+  ════════════════════════════════════════════════════════ -->
+  <section class="hero" aria-label="La Nueva Colombia — Portada">
+    <div class="hero__bg-carousel" aria-hidden="true">
+      <div class="hero__bg hero__bg--1 active"></div>
+      <div class="hero__bg hero__bg--2"></div>
+      <div class="hero__bg hero__bg--3"></div>
+    </div>
+    <div class="hero__overlay" aria-hidden="true"></div>
+    <div class="hero__gold-ray" aria-hidden="true"></div>
+    <div class="hero__content">
+      <p class="hero__eyebrow">Movimiento Ciudadano · Colombia</p>
+      <h1 class="hero__title">
+        El momento<br />ha llegado.<br />
+        <em>La Nueva Realidad</em><br />
+        ya está aquí.
+      </h1>
+      <p class="hero__subtitle">
+        Existe una sensación profunda de esperanza que vive en tu ser,<br />
+        que nadie puede explicarte con palabras, y que sabes que es una verdad.
+      </p>
+      <div class="hero__actions">
+        <a href="#manifiesto" class="btn btn--primary">Leer el Manifiesto</a>
+        <a href="#unete" class="btn btn--ghost">Únete al Movimiento</a>
+      </div>
+    </div>
+    <div class="hero__scroll" aria-hidden="true">
+      <span class="hero__scroll-label">Descubre</span>
+      <span class="hero__scroll-arrow"></span>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════
+       COUNTER BAR
+  ════════════════════════════════════════════════════════ -->
+  <div class="counter-bar" aria-label="Estadísticas del movimiento">
+    <div class="container">
+      <div class="counter-grid">
+        <div class="counter-item reveal">
+          <div class="counter-num" data-target="47382" data-suffix="+">0</div>
+          <div class="counter-label">Colombianos Despertando</div>
+        </div>
+        <div class="counter-item reveal reveal-delay-1">
+          <div class="counter-num" data-target="32" data-suffix="">0</div>
+          <div class="counter-label">Departamentos Activos</div>
+        </div>
+        <div class="counter-item reveal reveal-delay-2">
+          <div class="counter-num" data-target="218" data-suffix="+">0</div>
+          <div class="counter-label">Meditaciones Compartidas</div>
+        </div>
+        <div class="counter-item reveal reveal-delay-3">
+          <div class="counter-num" data-target="12" data-suffix="">0</div>
+          <div class="counter-label">Proyectos en Marcha</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════════
+       GALERÍA
+  ════════════════════════════════════════════════════════ -->
+  <section class="gallery-slider-wrap" aria-label="Galería del movimiento">
+    <div class="gallery-arrows" aria-hidden="true">
+      <button class="gallery-arrow" id="gallery-prev" aria-label="Imagen anterior">&#8249;</button>
+      <button class="gallery-arrow" id="gallery-next" aria-label="Imagen siguiente">&#8250;</button>
+    </div>
+    <div class="gallery-slider" id="gallery-slider">
+      <div class="gallery-slide active">
+        <img src="assets/gallery-02.jpg" alt="Amanecer en los Andes colombianos — luz divina sobre los valles" loading="eager" decoding="async" />
+      </div>
+      <div class="gallery-slide">
+        <img src="assets/gallery-03.jpg" alt="Colombianos en meditación colectiva — círculo de unidad" loading="lazy" decoding="async" />
+      </div>
+      <div class="gallery-slide">
+        <img src="assets/gallery-01.jpg" alt="Ciudadanos colombianos unidos en la plaza — paz y esperanza" loading="lazy" decoding="async" />
+      </div>
+      <div class="gallery-slide">
+        <img src="assets/gallery-04.jpg" alt="Colombia como faro de luz para la humanidad" loading="lazy" decoding="async" />
+      </div>
+    </div>
+    <div class="gallery-nav" role="tablist" aria-label="Imágenes de la galería">
+      <button class="gallery-dot active" role="tab" aria-selected="true" aria-label="Imagen 1" data-index="0"></button>
+      <button class="gallery-dot" role="tab" aria-selected="false" aria-label="Imagen 2" data-index="1"></button>
+      <button class="gallery-dot" role="tab" aria-selected="false" aria-label="Imagen 3" data-index="2"></button>
+      <button class="gallery-dot" role="tab" aria-selected="false" aria-label="Imagen 4" data-index="3"></button>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════
+       MANIFIESTO
+  ════════════════════════════════════════════════════════ -->
+  <section class="section section--dark" id="manifiesto" aria-labelledby="manifiesto-heading">
+    <div class="container">
+      <div class="manifiesto-split">
+        <div class="manifiesto-video-wrap reveal" id="video-embed-root">
+          <!-- Aquí va el video cuando esté listo. Por ahora placeholder. -->
+          <div class="manifiesto-video-placeholder">
+            <div class="video-play-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+            </div>
+            <p>El video introductorio<br /><strong style="color:rgba(255,255,255,.4)">"El Despertar"</strong><br />estará disponible pronto</p>
+          </div>
+        </div>
+        <div class="manifiesto-text reveal reveal-delay-1">
+          <div class="section-head">
+            <span class="section-eyebrow">El Manifiesto</span>
+            <h2 class="section-title" id="manifiesto-heading">
+              Tierra bendecida,<br />
+              <em>luz de esperanza,<br />
+              para la humanidad.</em>
+            </h2>
+          </div>
+          <div class="manifiesto-quote">
+            <p>Existe una realidad más completa y satisfactoria más allá de nuestras ideas heredadas y nuestros quehaceres diarios.</p>
+
+            <!-- Carrusel de 4 frases -->
+            <div class="manifiesto-carousel" id="manifiesto-carousel" aria-label="Frases del Manifiesto">
+              <div class="manifiesto-slides" id="manifiesto-slides">
+
+                <div class="manifiesto-slide active" role="group" aria-label="Frase 1 de 5">
+                  <p><strong>Algo profundamente sabio nos murmura entre sueños y visiones</strong> que esta tierra bendita que inspira anhelos y esperanza, nació para ser el faro de luz para toda la humanidad.</p>
+                </div>
+
+                <div class="manifiesto-slide" role="group" aria-label="Frase 2 de 5">
+                  <p><span style="color:var(--gold)">Es una sensación profunda de esperanza que vive en tu corazón,</span> y que nadie puede explicarte con palabras, y que sabes que es una verdad.</p>
+                </div>
+
+                <div class="manifiesto-slide" role="group" aria-label="Frase 3 de 5">
+                  <p><span style="color:var(--gold)">Vives en una tierra bendecida con recursos y paisajes hermosos, de belleza invaluable.</span> Eres parte de una creación inspirada por una mente bondadosa que vive fuera del espacio y del tiempo: <span style="color:var(--gold)">El Creador.</span></p>
+                </div>
+
+                <div class="manifiesto-slide" role="group" aria-label="Frase 4 de 5">
+                  <p>Ha llegado el momento decisivo para entrar a la nueva humanidad. <strong>Es hora de salir del estado de esclavitud mental impuesta por energías negativas.</strong></p>
+                </div>
+
+                <div class="manifiesto-slide" role="group" aria-label="Frase 5 de 5">
+                  <p>Él Creador lo ha dispuesto todo para que llenos de admiración, le descubramos y busquemos conocerle <span style="color:var(--gold)">accediendo al siguiente nivel de consciencia, más afín con la felicidad y la paz que buscamos.</span></p>
+                </div>
+
+              </div><!-- /slides -->
+
+              <!-- Navegación -->
+              <div class="manifiesto-carousel-nav">
+                <button class="mc-arrow mc-arrow--prev" id="mc-prev" aria-label="Frase anterior">&#8249;</button>
+                <div class="mc-dots" id="mc-dots" role="tablist">
+                  <button class="mc-dot active" aria-label="Frase 1" data-idx="0"></button>
+                  <button class="mc-dot" aria-label="Frase 2" data-idx="1"></button>
+                  <button class="mc-dot" aria-label="Frase 3" data-idx="2"></button>
+                  <button class="mc-dot" aria-label="Frase 4" data-idx="3"></button>
+                  <button class="mc-dot" aria-label="Frase 5" data-idx="4"></button>
+                </div>
+                <button class="mc-arrow mc-arrow--next" id="mc-next" aria-label="Frase siguiente">&#8250;</button>
+              </div>
+            </div><!-- /manifiesto-carousel -->
+
+          <div style="margin-top:2rem">
+            <a href="#contenido" class="btn btn--primary">Ver el Video Completo</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════
+       DECLARACIÓN — El Despertar (de la introducción)
+  ════════════════════════════════════════════════════════ -->
+  <section class="section section--dark-2" id="declaracion" aria-labelledby="declaracion-heading">
+    <div class="container" style="max-width:760px; text-align:center;">
+      <span class="section-eyebrow reveal">La Declaración del Despertar</span>
+      <div class="manifiesto-quote reveal" style="text-align:left; margin-top:2rem;">
+        <p>¿Cuánto tiempo más vamos a seguir defendiendo y protegiendo el mismo tipo de pensamiento que solo nos quiere destruir por dentro?</p>
+        <blockquote>
+          Nadie puede obligarte a sufrir mentalmente si tú no le das ese poder. La llave para salir de esa oscuridad ilusoria siempre ha estado en nuestras manos.
+        </blockquote>
+        <p>Sana ahora mismo esa rabia, esa tristeza que te ha consumido y ese odio que te ciega los ojos. <strong>En el fondo de tu ser sabes bien que eso no viene de ti.</strong> Son frecuencias bajas, programas extraños y cadenas invisibles que buscaron controlar tu energía porque saben que dentro de ti vive la semilla de tu destino.</p>
+        <p>Hoy un destello de verdad penetra el muro de división que las tinieblas levantaron. <strong>¡Tu despertar es inevitable!</strong></p>
+      </div>
+
+      <div class="reveal" style="margin-top:3rem; padding:2rem; background:rgba(255,255,255,.04); border-radius:1.25rem; border:1px solid hsla(45,98%,51%,.2);">
+        <p class="section-eyebrow" style="color:var(--gold); margin-bottom:1.5rem;">Las Afirmaciones del Ser</p>
+        <div style="display:flex; flex-direction:column; gap:1rem; font-family:var(--ff-serif); font-size:clamp(1.1rem,2.5vw,1.5rem); font-style:italic; color:rgba(255,255,255,.9); line-height:1.5;">
+          <p>Yo Soy quien rompe con todos los velos oscuros.</p>
+          <p>Yo Soy quien desmantela el engaño.</p>
+          <p>Yo Soy quien decide cambiar la frecuencia de mis pensamientos.</p>
+        </div>
+        <p style="margin-top:2rem; font-family:var(--ff-serif); font-style:italic; color:var(--gold); font-size:1.05rem;">
+          Que así sea… hoy y siempre.<br />
+          <span style="font-size:.9em; opacity:.7;">Amén, Amén, Amén.</span>
+        </p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════════
+       PILARES
+  ════════════════════════════════════════════════════════ -->
+  <section class="section section--dark" id="pilares" aria-labelledby="pilares-heading">
+    <div class="container">
+      <header class="section-head center reveal">
+        <span class="section-eyebrow">Los Fundamentos</span>
+        <h2 class="section-title" id="pilares-heading">
+          Pilares de<br /><em>Transformación Total</em></h2>
+        <p class="section-intro" style="margin-inline:auto; margin-top:.75rem;">Once pilares en tres niveles: del despertar interior a las acciones concretas, y de las acciones a las estructuras que garantizan que el cambio perdure para las generaciones que vienen.</p>
+      </header>
+
+      <!-- Carousel principal: 3 capítulos -->
+      <div class="pilares-carousel-wrap" id="pilares-carousel" tabindex="0" aria-label="Pilares de Transformación Total">
+        <button class="pilares-arrow pilares-arrow--prev" id="pilares-prev" aria-label="Capítulo anterior">&#8249;</button>
+        <button class="pilares-arrow pilares-arrow--next" id="pilares-next" aria-label="Capítulo siguiente">&#8250;</button>
+        <div class="pilares-track" id="pilares-track">
+          <!-- Chapter cards injected by JS -->
+        </div><!-- /pilares-track -->
+        <div class="pilares-footer">
+          <div class="pilares-dots" id="pilares-dots" role="tablist" aria-label="Navegar capítulos"></div>
+        </div>
+      </div><!-- /pilares-carousel-wrap -->
+
+      <!-- Modal overlay: abre al hacer clic en "Ver pilares" -->
+      <div class="pilares-sub-panel" id="pilares-sub-panel"
+           role="dialog" aria-modal="true" aria-hidden="true"
+           aria-labelledby="sub-panel-chapter-label">
+        <!-- Backdrop oscuro — clic cierra el modal -->
+        <div class="sub-panel-backdrop" id="sub-panel-backdrop"></div>
+        <!-- Tarjeta del modal -->
+        <div class="sub-panel-inner">
+          <!-- Cabecera con botón volver -->
+          <div class="sub-panel-header">
+            <button class="sub-back-btn" id="sub-panel-close" aria-label="Volver a los capítulos">
+              <span class="sub-back-arrow">&#8592;</span>
+              <span>Volver</span>
+            </button>
+            <div class="sub-panel-title-block">
+              <p class="sub-panel-eyebrow">Pilares de este nivel</p>
+              <h4 class="sub-panel-chapter-label" id="sub-panel-chapter-label"></h4>
+            </div>
+          </div>
+          <!-- Mini carrusel de pilares -->
+          <div class="sub-carousel">
+            <button class="sub-arrow sub-arrow--prev" id="sub-prev" aria-label="Pilar anterior">&#8249;</button>
+            <button class="sub-arrow sub-arrow--next" id="sub-next" aria-label="Pilar siguiente">&#8250;</button>
+            <div class="sub-track" id="sub-track">
+              <!-- Pillar cards injected by JS -->
+            </div>
+          </div>
+          <!-- Pie del modal -->
+          <div class="sub-panel-footer">
+            <div class="sub-dots" id="sub-dots" role="tablist"></div>
+            <span class="sub-counter" id="sub-counter">1 de 3</span>
+          </div>
+        </div>
+      </div><!-- /pilares-sub-panel -->
+
+    </div><!-- /container -->
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════════
+       MEDITACIÓN
+  ════════════════════════════════════════════════════════ -->
+  <section class="section section--alt" id="meditacion" aria-labelledby="meditacion-heading">
+    <div class="container">
+      <div class="manifiesto-split">
+        <div class="reveal" style="display:flex; flex-direction:column; justify-content:center;">
+          <header class="section-head">
+            <span class="section-eyebrow">Herramienta Diaria</span>
+            <h2 class="section-title" id="meditacion-heading" style="color:var(--text);">
+              Elevar la calidad<br />de los pensamientos,<br /><em style="color:var(--gold-dim);">transforma la realidad.</em>
+            </h2>
+          </header>
+          <div style="font-size:.95rem; color:var(--text-muted); line-height:1.9; display:flex; flex-direction:column; gap:1rem;">
+            <p>El cerebro es un receptor de información. La mente no está localizada en el cerebro, sino que opera como un televisor que recibe la información de una señal que está disponible en el entorno. La mente racional es una herramienta poderosa que nos permite operar a nivel físico, y como depende de la información de los 5 sentidos, por ello no tiene la capacidad de conectarse con la supra-lógica de la inteligencia superior que conoce nuestro propósito profundo y que está más allá del tiempo y el espacio: <strong>El Espíritu.</strong></p>
+            <p>La mente es un recipiente de pensamientos y programas que nos ayudan a analizar y comprender. Pero es <strong style="color:var(--text);">en el corazón donde reside la consciencia</strong> para decidir cuándo algo está bien o está mal.</p>
+            <p>Esta práctica diaria te invita a entrar en silencio contigo mismo, a limpiar el ruido que el entorno ha implantado, y a sintonizarte con la frecuencia de paz, amor y claridad que es tu estado natural.</p>
+          </div>
+          <div style="margin-top:2rem; display:flex; gap:1rem; flex-wrap:wrap;">
+            <a href="#contenido" class="btn btn--primary btn--sm">Ver Meditaciones</a>
+            <a href="#unete" class="btn btn--ghost-dark btn--sm">Recibir en WhatsApp</a>
+          </div>
+        </div>
+        <div class="reveal reveal-delay-1" style="display:flex; flex-direction:column; gap:1.25rem;">
+          <img src="assets/gallery-03.jpg"
+               alt="Colombianos en círculo de meditación colectiva"
+               style="border-radius:1.25rem; width:100%; object-fit:cover; box-shadow:0 12px 48px rgba(0,0,0,.15);"
+               loading="lazy" decoding="async" />
+          <blockquote style="border-left:3px solid var(--gold-dim); padding-left:1.5rem; font-family:var(--ff-serif); font-style:italic; color:var(--text); font-size:1.05rem; margin:0;">
+            "Cuando cambiamos la forma de ver las cosas, es cuando abrimos nuevas puertas y surgen oportunidades que solo estaban esperando a que abandonemos nuestra mentalidad de desventaja."
+          </blockquote>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════
+       PROPUESTAS
+  ════════════════════════════════════════════════════════ -->
+  <section class="section" id="propuestas" aria-labelledby="propuestas-heading">
+    <div class="container">
+      <header class="section-head center reveal">
+        <span class="section-eyebrow">Acciones Concretas</span>
+        <h2 class="section-title" id="propuestas-heading">Lo que podemos <em>construir juntos</em></h2>
+        <p class="section-intro" style="margin-inline:auto; margin-top:.75rem;">Un movimiento interior que se materializa en acciones tangibles. Estas son las semillas que sembramos hoy para cosechar mañana.</p>
+      </header>
+      <div class="propuestas-grid">
+
+        <article class="propuesta-card reveal">
+          <p class="propuesta-marker">01 · Interior</p>
+          <div class="propuesta-icon" aria-hidden="true">🧠</div>
+          <h3 class="propuesta-title">Educación Emocional desde la Infancia</h3>
+          <p class="propuesta-desc">Integrar herramientas de inteligencia emocional, meditación y pensamiento crítico en los currículos escolares para sembrar una nueva generación libre de programas de miedo.</p>
+        </article>
+
+        <article class="propuesta-card reveal reveal-delay-1">
+          <p class="propuesta-marker">02 · Comunidad</p>
+          <div class="propuesta-icon" aria-hidden="true">🏡</div>
+          <h3 class="propuesta-title">Redes de Apoyo Ciudadano</h3>
+          <p class="propuesta-desc">Crear círculos locales de apoyo mutuo donde vecinos se convierten en red de cuidado, reemplazando el miedo al otro con el reconocimiento del ser en el otro.</p>
+        </article>
+
+        <article class="propuesta-card reveal reveal-delay-2">
+          <p class="propuesta-marker">03 · Tierra</p>
+          <div class="propuesta-icon" aria-hidden="true">🌿</div>
+          <h3 class="propuesta-title">Custodios del Territorio</h3>
+          <p class="propuesta-desc">Movimiento de restauración ambiental liderado por ciudadanos que reconocen en la tierra bendita de Colombia un regalo sagrado a proteger para las generaciones futuras.</p>
+        </article>
+
+        <article class="propuesta-card reveal reveal-delay-3">
+          <p class="propuesta-marker">04 · Economía</p>
+          <div class="propuesta-icon" aria-hidden="true">🔄</div>
+          <h3 class="propuesta-title">Economía de la Abundancia</h3>
+          <p class="propuesta-desc">Fomentar redes de intercambio, emprendimiento con propósito y economía circular que reemplaze la mentalidad de escasez con la evidencia de la abundancia natural de Colombia.</p>
+        </article>
+
+        <article class="propuesta-card reveal">
+          <p class="propuesta-marker">05 · Voz</p>
+          <div class="propuesta-icon" aria-hidden="true">📣</div>
+          <h3 class="propuesta-title">Medios de Verdad Ciudadana</h3>
+          <p class="propuesta-desc">Plataformas de comunicación creadas por y para colombianos, que compartan historias de transformación, soluciones reales y voces auténticas en lugar de narrativas de división.</p>
+        </article>
+
+        <article class="propuesta-card reveal reveal-delay-1">
+          <p class="propuesta-marker">06 · Liderazgo</p>
+          <div class="propuesta-icon" aria-hidden="true">🕊️</div>
+          <h3 class="propuesta-title">Liderazgo desde la Consciencia</h3>
+          <p class="propuesta-desc">Formación de líderes ciudadanos que gobiernan desde valores espirituales de servicio, transparencia y amor genuino al bien común, en todos los niveles de la sociedad.</p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════
+       HUB DE CONTENIDO
+  ════════════════════════════════════════════════════════ -->
+  <section class="section hub-section" id="contenido" aria-labelledby="hub-heading">
+    <div class="container">
+      <header class="section-head reveal">
+        <span class="section-eyebrow">Canal del Movimiento</span>
+        <h2 class="section-title" id="hub-heading">Contenido para<br /><em>Compartir y Despertar</em></h2>
+        <p class="section-intro" style="margin-top:.75rem;">Videos, meditaciones, documentos y recursos para difundir el movimiento. Descarga, comparte en WhatsApp y redes sociales.</p>
+      </header>
+
+      <!-- Tabs -->
+      <div class="hub-tabs" role="tablist" aria-label="Categorías de contenido" id="hub-tabs">
+        <button class="hub-tab active" role="tab" aria-selected="true"  data-cat="todos"        id="tab-todos">Todos</button>
+        <button class="hub-tab" role="tab" aria-selected="false" data-cat="manifiestos"  id="tab-manifiestos">Manifiestos</button>
+        <button class="hub-tab" role="tab" aria-selected="false" data-cat="meditaciones" id="tab-meditaciones">Meditaciones</button>
+        <button class="hub-tab" role="tab" aria-selected="false" data-cat="propuestas"   id="tab-propuestas">Propuestas</button>
+        <button class="hub-tab" role="tab" aria-selected="false" data-cat="testimonios"  id="tab-testimonios">Testimonios</button>
+        <button class="hub-tab" role="tab" aria-selected="false" data-cat="noticias"     id="tab-noticias">Noticias</button>
+        <button class="hub-tab" role="tab" aria-selected="false" data-cat="compartir"    id="tab-compartir">Para Compartir</button>
+        <button class="hub-tab" role="tab" aria-selected="false" data-cat="donaciones"   id="tab-donaciones">Donaciones</button>
+        <button class="hub-tab" role="tab" aria-selected="false" data-cat="proyectos"    id="tab-proyectos">Proyectos</button>
+      </div>
+
+      <!-- Grid de videos -->
+      <div class="hub-grid" id="hub-grid" aria-live="polite" aria-label="Videos del movimiento">
+        <!-- Renderizado por content-hub.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════
+       VALORES
+  ════════════════════════════════════════════════════════ -->
+  <section class="section section--alt" id="valores" aria-labelledby="valores-heading">
+    <div class="container">
+      <header class="section-head center reveal">
+        <span class="section-eyebrow">Los Valores</span>
+        <h2 class="section-title" id="valores-heading">La semilla de nuestra<br /><em>nueva realidad</em></h2>
+      </header>
+      <div class="valores-grid">
+        <div class="valor-card reveal">
+          <div class="valor-icon-wrap" aria-hidden="true">🕊️</div>
+          <h3 class="valor-name">Paz Interior</h3>
+          <p class="valor-desc">La paz que buscamos en el mundo debe primero encontrarse en nuestra mente y nuestro corazón. Es el primer acto de transformación social.</p>
+        </div>
+        <div class="valor-card reveal reveal-delay-1">
+          <div class="valor-icon-wrap" aria-hidden="true">🤝</div>
+          <h3 class="valor-name">Unidad</h3>
+          <p class="valor-desc">Somos más lo que nos une que lo que nos diferencia. La unidad no borra la diversidad; la eleva y la convierte en fortaleza colectiva.</p>
+        </div>
+        <div class="valor-card reveal reveal-delay-2">
+          <div class="valor-icon-wrap" aria-hidden="true">✨</div>
+          <h3 class="valor-name">Verdad</h3>
+          <p class="valor-desc">Buscar, decir y vivir la verdad aunque sea incómoda. La verdad libera; el engaño encadena. Elegimos ser libres.</p>
+        </div>
+        <div class="valor-card reveal reveal-delay-3">
+          <div class="valor-icon-wrap" aria-hidden="true">💛</div>
+          <h3 class="valor-name">Amor Activo</h3>
+          <p class="valor-desc">El amor no es pasivo. Es la energía más poderosa del universo, y se convierte en fuerza transformadora cuando se expresa en acción consciente y servicio genuino.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════
+       CÓMO PARTICIPAR
+  ════════════════════════════════════════════════════════ -->
+  <section class="section section--dark" id="participar" aria-labelledby="participar-heading">
+    <div class="container">
+      <header class="section-head center reveal">
+        <span class="section-eyebrow">Tu Camino</span>
+        <h2 class="section-title" id="participar-heading">Cómo <em>activar tu parte</em></h2>
+        <p class="section-intro" style="margin-inline:auto; margin-top:.75rem;">Este momento lo has decidido desde antes de nacer. Sabes que has venido a esta existencia con un propósito poderoso.</p>
+      </header>
+      <ol class="pasos-list" aria-label="Pasos para participar">
+        <li class="paso reveal">
+          <div class="paso-num" aria-hidden="true">01</div>
+          <h3 class="paso-title">Despierta tu Consciencia</h3>
+          <p class="paso-desc">Practica la meditación diaria. Observa tus pensamientos sin identificarte con ellos. Recuerda quién eres más allá de los programas heredados.</p>
+        </li>
+        <li class="paso reveal reveal-delay-1">
+          <div class="paso-num" aria-hidden="true">02</div>
+          <h3 class="paso-title">Comparte el Despertar</h3>
+          <p class="paso-desc">Descarga los videos, audios e imágenes del movimiento. Compártelos en tus grupos de WhatsApp, Instagram, Facebook y con tu familia.</p>
+        </li>
+        <li class="paso reveal reveal-delay-2">
+          <div class="paso-num" aria-hidden="true">03</div>
+          <h3 class="paso-title">Construye en tu Entorno</h3>
+          <p class="paso-desc">Lleva los valores del movimiento a tu hogar, tu barrio, tu trabajo. Sé el ejemplo viviente de la Colombia nueva que quieres ver.</p>
+        </li>
+        <li class="paso reveal reveal-delay-3">
+          <div class="paso-num" aria-hidden="true">04</div>
+          <h3 class="paso-title">Únete a la Red</h3>
+          <p class="paso-desc">Regístrate en el movimiento. Conecta con otros colombianos despertando. Juntos creamos el campo de energía que transforma la realidad colectiva.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════
+       ÚNETE — FORMULARIO
+  ════════════════════════════════════════════════════════ -->
+  <section class="section llamado-section" id="unete" aria-labelledby="unete-heading">
+    <div class="container">
+      <div class="llamado-inner">
+        <div class="reveal">
+          <blockquote class="llamado-quote">
+            "El universo entero está lleno de oportunidades ilimitadas esperando a que dejemos de operar en una mentalidad de desventaja. ¡Basta ya del papel de víctimas! Somos dueños de nuestras emociones y de nuestros destinos."
+            <cite>— La Nueva Colombia</cite>
+          </blockquote>
+          <img src="assets/gallery-04.jpg"
+               alt="Colombia como faro de luz para el mundo"
+               style="margin-top:2.5rem; border-radius:1.25rem; width:100%; max-width:480px; opacity:.8;"
+               loading="lazy" decoding="async" />
+        </div>
+        <div class="llamado-form-wrap reveal reveal-delay-2">
+          <h2 class="llamado-title" id="unete-heading">Activa tu parte del<br />milagro colectivo</h2>
+          <p class="llamado-sub">Regístrate para recibir meditaciones, contenido y actualizaciones del movimiento directamente en tu WhatsApp o email.</p>
+          <form class="join-form" id="join-form" action="#" method="post" novalidate>
+            <div class="form-row">
+              <label class="form-label">
+                <span>Nombre completo</span>
+                <input type="text" name="nombre" required autocomplete="given-name" placeholder="Tu nombre" id="f-nombre" />
+              </label>
+              <label class="form-label">
+                <span>Ciudad / Departamento</span>
+                <input type="text" name="ciudad" placeholder="Ej: Medellín, Antioquia" id="f-ciudad" />
+              </label>
+            </div>
+            <div class="form-row">
+              <label class="form-label">
+                <span>WhatsApp</span>
+                <input type="tel" name="whatsapp" autocomplete="tel" placeholder="+57 300 000 0000" id="f-whatsapp" />
+              </label>
+              <label class="form-label">
+                <span>Email</span>
+                <input type="email" name="email" autocomplete="email" placeholder="tu@email.com" id="f-email" />
+              </label>
+            </div>
+            <label class="form-label form-full">
+              <span>¿Cómo quieres participar?</span>
+              <select name="participacion" id="f-participacion">
+                <option value="">Elige una opción…</option>
+                <option value="meditacion">Recibir meditaciones diarias</option>
+                <option value="compartir">Difundir el contenido en redes</option>
+                <option value="circulo">Crear un círculo local en mi ciudad</option>
+                <option value="proyecto">Participar en un proyecto concreto</option>
+                <option value="apoyo">Apoyar económicamente el movimiento</option>
+                <option value="todo">Todo lo anterior</option>
+              </select>
+            </label>
+            <label class="form-label form-full">
+              <span>Mensaje (opcional)</span>
+              <textarea name="mensaje" placeholder="Comparte tu intención, tu ciudad, o cómo puedes aportar…" id="f-mensaje"></textarea>
+            </label>
+            <button type="submit" class="btn btn--primary" style="width:100%; justify-content:center;" id="f-submit">
+              Activar mi participación
+            </button>
+          </form>
+          <div class="form-success" id="form-success">
+            <div style="font-size:2rem; margin-bottom:.75rem;">✨</div>
+            <h3>¡Bienvenido al Movimiento!</h3>
+            <p style="color:rgba(255,255,255,.65); font-size:.9rem; margin-top:.5rem;">Tu registro ha sido recibido. Pronto recibirás el primer mensaje de activación.</p>
+            <p style="color:var(--gold); font-family:var(--ff-serif); font-style:italic; margin-top:1.25rem;">Que así sea… hoy y siempre.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ═══════════════════════════════════════════════════
+     FOOTER
+════════════════════════════════════════════════════════ -->
+<footer class="site-footer" aria-label="Pie de página">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <strong>La Nueva Colombia</strong>
+      <p>Movimiento ciudadano de despertar y transformación pacífica.</p>
+    </div>
+    <nav class="footer-social" aria-label="Redes sociales">
+      <a class="footer-social-link" href="#" aria-label="WhatsApp">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      </a>
+      <a class="footer-social-link" href="#" aria-label="Instagram">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+      </a>
+      <a class="footer-social-link" href="#" aria-label="Facebook">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+      </a>
+      <a class="footer-social-link" href="#" aria-label="YouTube">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 00-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 00-1.95 1.96A29 29 0 001 12a29 29 0 00.46 5.58A2.78 2.78 0 003.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 001.95-1.95A29 29 0 0023 12a29 29 0 00-.46-5.58zM9.75 15.02V8.98L15.5 12l-5.75 3.02z"/></svg>
+      </a>
+    </nav>
+    <p class="footer-copy">© <span id="year"></span> La Nueva Colombia. Todos los derechos reservados.</p>
+  </div>
+</footer>
+
+<!-- WhatsApp Float — reemplaza XXXXXXXXXX con el número real -->
+<a class="wa-float" href="https://wa.me/+573000000000" target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<!-- VIDEO MODAL -->
+<div class="video-modal" id="video-modal" role="dialog" aria-modal="true" aria-label="Reproductor de video" aria-hidden="true">
+  <div class="video-modal__panel" style="position:relative;">
+    <button class="modal-close" id="modal-close" aria-label="Cerrar video">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+    <div class="video-modal__layout">
+      <!-- Player -->
+      <div class="modal-player-col">
+        <div class="modal-player" id="modal-player">
+          <div class="modal-player-placeholder" id="modal-player-placeholder">
+            <div class="video-play-icon" style="opacity:.3" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+            </div>
+            <p>Selecciona un video para reproducir</p>
+          </div>
+        </div>
+      </div>
+      <!-- Info -->
+      <div class="modal-info-col" id="modal-info-col">
+        <div class="modal-info-header">
+          <div class="modal-cat-badge" id="modal-cat-badge"></div>
+          <h2 class="modal-video-title" id="modal-video-title">Título del video</h2>
+          <div class="modal-meta" id="modal-meta"></div>
+        </div>
+        <!-- Share -->
+        <div class="modal-share-bar" id="modal-share-bar">
+          <button class="share-btn share-btn--wa" id="share-wa" aria-label="Compartir en WhatsApp">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            WhatsApp
+          </button>
+          <button class="share-btn share-btn--fb" id="share-fb" aria-label="Compartir en Facebook">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+            Facebook
+          </button>
+          <button class="share-btn share-btn--ig" id="share-ig" aria-label="Compartir en Instagram">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1" fill="white" stroke="none"/></svg>
+            Instagram
+          </button>
+          <button class="share-btn share-btn--copy" id="share-copy" aria-label="Copiar enlace">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+            Copiar enlace
+          </button>
+        </div>
+        <!-- Description -->
+        <div class="modal-description" id="modal-description">
+          <button class="modal-description-toggle" id="desc-toggle" aria-expanded="true">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            Descripción completa
+          </button>
+          <div class="modal-desc-body" id="modal-desc-body"></div>
+        </div>
+        <!-- Downloads -->
+        <div class="modal-downloads" id="modal-downloads" hidden>
+          <p class="modal-downloads-title">Recursos Descargables</p>
+          <div class="downloads-list" id="downloads-list"></div>
+        </div>
+        <!-- Related -->
+        <div class="modal-related" id="modal-related">
+          <p class="modal-related-title">Más Videos</p>
+          <div class="related-list" id="related-list"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="js/content-hub.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
